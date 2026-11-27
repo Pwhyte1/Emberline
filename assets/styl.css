@@ -1,0 +1,344 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    background-color: rgb(253, 243, 242);
+}
+header{
+    height: 70px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgb(253, 243, 242);
+}
+.logo{
+    font-size: clamp(20px, 6vw, 3rem);
+    color: rgb(70, 18, 18);
+    font-weight: 700;
+}
+.hamburger{
+    display: none;
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    padding: 0;
+    border: 1px solid saddlebrown;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.hamburger span, .hamburger span::after, .hamburger span::before{
+    width: 25px;
+    height: 2px;
+    position: relative;
+    content: "";
+    margin: 0 auto;
+    display: block;
+    background-color: black;
+    border-radius: 6px;
+}
+.hamburger span::after{
+    position: absolute;
+    top: 6px;
+    content: "";
+}
+.hamburger span::before{
+    position: absolute;
+    top: -6px;
+    content: "";
+}
+.hamburger.active span{
+    background-color: transparent;
+}
+.hamburger.active span::after{
+    transform: translateY(-6px)rotate(-45deg);
+}
+.hamburger.active span::before{
+    transform: translateY(6px)rotate(45deg);
+}
+.header-container{
+    margin: 0 auto;
+    height: 100%;
+    padding: 10px;
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+.nav-links ul{
+      display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+   
+}
+ul a{
+    text-decoration: none;
+    color: rgb(70, 18, 18);
+    cursor: pointer;
+}
+
+.btn{
+    padding: 10px 20px;
+    border-radius: 15px;
+    border: none;
+    background-color: saddlebrown;
+    color: white;
+    cursor: pointer;
+}
+.main-container{
+    margin: 0 auto;
+    height: 100%;
+    width: 100%;
+    max-width: 1200px;
+}
+#home{
+    display: flex;
+    align-items: center;
+    color: rgb(214, 207, 207);
+    padding: 20px 80px;
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.6)),url(images/hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height:400px;
+    position: relative;
+}
+.small{
+    text-transform: uppercase;
+}
+.hero{
+     width: 400px;
+
+}
+.hero h1{
+    margin: 10px 0;
+    font-size: clamp(2rem, 5vw, 2.5rem);
+}
+.buttons{
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.buttons button{
+    font-size: 20px;
+    padding: 10px;
+    background-color: saddlebrown;
+    color: rgb(214, 207, 207);
+    border: none;
+    border-radius: 15px;
+    transition: transform .3s;
+}
+.buttons button:nth-child(2){
+    background: black;
+    border: 1px solid white;
+    color: white;
+}
+.buttons >button:hover{
+    transform: translateY(-5px);
+
+}
+.open{
+    width: 200px;
+    right: 20px;
+    bottom: 20px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    color: black;
+    position: absolute;
+}
+.open h2{
+    font-size: 15px;
+}
+.open p{
+    font-size: 12px;
+}
+.open span{
+    font-size: 10px;
+}
+.sourced .cards{
+    padding: 10px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+}
+.cards .box h3{
+    color: saddlebrown;
+}
+.sourced {
+    margin-top: 35px;
+}
+.cards .box{
+    padding: 10px 0;
+    border-top: 2px solid saddlebrown;
+}
+.cards .box p{
+    font-size: 12px;
+    margin: 3px 0;
+}
+.flex{
+    padding: 10px;
+    align-items: center;
+    gap: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.flex img{
+    width: 100%;
+    border-radius: 15px;
+}
+.flex h4{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.flex p{
+    font-size: 13px;
+    line-height: 1.3;
+}
+.favourite{
+    padding: 10px;
+}
+.bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.boxs{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.img-box{
+    height: 200px;
+    margin-bottom: 10px;
+}
+.card{
+    border: 1px solid rgb(229, 226, 226);
+    background: rgb(255, 241, 241);
+    border-radius: 15px;
+    padding: 10px;
+}
+.boxs img{
+    border-radius: 15px;
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+    height: 100%;
+}
+.amount{
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.amount span{
+    color: saddlebrown;
+}
+.Emberline-coffee{
+    background-color: black;
+    color: whitesmoke;
+    display: grid;
+    padding: 20px 10px;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+.Emberline-coffee img{
+    width: 100%;
+}
+.Emberline-coffee h2{
+    font-size: 2rem;
+}
+.one{
+    background-color: blanchedalmond;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;justify-content: center;
+    color: saddlebrown;
+    font-size: 1.9rem;
+}
+.pick{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 20px 0 50px;
+}
+.pick p{
+    color: rgb(214, 207, 207);
+}
+.pick h2{
+    margin: 0px 0px 5px;
+    font-size: 1.5rem;
+}
+.join{
+    background-color: saddlebrown;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    transition: transform .3s;
+}
+.join:hover{
+    transform: translateY(-5px);
+}
+
+@media screen and (min-width: 320px) and (max-width: 767px){
+    .hamburger{
+        display: block;
+    }
+    .nav-links{
+        position: absolute;
+        visibility: hidden;
+    }
+    .nav-links.open{
+        display: flex;
+    }
+    .sourced .cards{
+        grid-template-columns: 1fr;
+    }
+    .flex{
+        grid-template-columns: 1fr;
+    }
+    .boxs{
+        grid-template-columns: 1fr;
+    }
+    .Emberline-coffee{
+        grid-template-columns: 1fr;
+    }
+    .one{
+        height: auto;
+    }
+    .bar{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .flex h4{
+        font-size: 2.4rem;
+    }
+    #home{
+        padding: 10px;
+        min-height: 500px;
+    }
+    .buttons{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .open{
+        bottom: 10px;
+        left: 10px;
+    }
+}
