@@ -2,6 +2,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    user-select: none;
 }
 
 body{
@@ -96,12 +97,17 @@ ul a{
     background-color: saddlebrown;
     color: white;
     cursor: pointer;
+    transition: transform .3s;
+}
+.btn:hover{
+    background: black;
+    transform: scale(1.04);
 }
 .main-container{
     margin: 0 auto;
     height: 100%;
     width: 100%;
-    max-width: 1200px;
+    max-width: 1400px;
 }
 #home{
     display: flex;
@@ -179,6 +185,7 @@ ul a{
 }
 .sourced {
     margin-top: 35px;
+    padding: 10px;
 }
 .cards .box{
     padding: 10px 0;
@@ -263,8 +270,8 @@ ul a{
 }
 .one{
     background-color: blanchedalmond;
-    width: 50px;
-    height: 50px;
+    width: 40px;
+    height: 40px;   
     border-radius: 50%;
     display: flex;
     align-items: center;justify-content: center;
@@ -295,17 +302,185 @@ ul a{
 .join:hover{
     transform: translateY(-5px);
 }
+.life-at{
+    margin-top: 20px;
+    padding: 10px;
+}
+.life-at h4{
+    color: rgb(66, 34, 19);
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+.grid{
+    
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 200px);
+    gap: 20px;
+}
+.grid .box img{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+   }
 
-@media screen and (min-width: 320px) and (max-width: 767px){
+.grid .box1{
+    grid-row:  span 2;
+    grid-column: span 2;
+    }
+.grid .box6{
+    grid-column: span 2;
+    }
+.grid .box2{
+    grid-row: span 2;
+    }
+.grid .box5{
+    grid-row: span 2;
+    }
+    .testimonail{
+        padding: 10px;
+        margin-top: 50px;
+        width: 100%;
+        border-radius: 15px;
+        background: rgb(250, 219, 181);
+        text-align: center;
+        height: 100px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .testimonail h5{
+        font-size: 1.6rem;
+        color: rgb(70, 18, 18);
+    }
+    .testimonail p{
+        font-size: 12px;
+    }
+    .visit{
+        gap: 35px;
+        padding: 10px;
+        margin-top: 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .come-visit{
+        padding: 25px;
+    }
+    .visit
+        h3{
+            font-size: 1.9rem;
+            margin-bottom: 10px;
+        }
+        .days{
+            border-bottom: 1px solid rgb(214, 207, 207);
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 10px;
+            align-items: center;
+        }
+        form{
+            background-color: antiquewhite;
+            padding: 25px;
+        }
+        .book{
+            gap: 15px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+        .book > div{
+            margin-top: 10px;
+        }
+        label{
+            width: 100%;
+        }
+        input{
+            padding: 10px;
+            border: 1px solid lightgray;
+            width: 100%;
+            border-radius: 10px;
+        }
+        #select{
+            width: 100%;
+            margin: 10px 0;
+            border: 1px solid rgb(233, 232, 232);
+            padding: 10px;
+            border-radius: 10px;
+        }
+    
+        textarea{width: 100%;
+            height: 100px;
+            border: 1px solid rgb(214, 207, 207);
+            background-color: white;
+            margin: 5px 0 10px;
+            resize: none;
+        }
+                          
+        .days span{
+           color: rgb(117, 68, 33);
+            font-size: 15px;
+        }
+        .address{
+            font-size: 12px;
+            color: rgb(97, 60, 33);
+        }
+
+        .footer-container{
+            max-width: 1400px;
+            width: 100%;
+            margin: 0 auto;
+            
+            display: flex;
+            justify-content: space-between;
+        }
+        .footer-container a{
+            text-decoration: none;
+            color: rgb(250, 219, 181);
+            display: block;
+            margin-top: 10px;
+        }
+        .footer-container h4{
+            font-size: 1.6rem;
+        }
+        .footer-container p{
+            color: rgb(250, 219, 181);
+            margin-top: 10px;
+        }
+        footer p{
+            color: rgb(250, 219, 181);
+        }
+        footer{
+            padding: 10px;
+            background-color: black;
+            color: white;
+        }
+    
+@media screen and (min-width: 320px) and (max-width: 699px){
     .hamburger{
         display: block;
     }
     .nav-links{
         position: absolute;
-        visibility: hidden;
+        flex-direction: column;
+        align-items: flex-start;
+        background-color: white;
+        width: 100%;
+        left: 0;
+        top: 60px;
+        padding: 10px;
+        visibility: hidden;;
+        max-height: 0;
+       transition: max-height .4s;
+        }
+    .nav-links ul{
+        flex-direction: column;
+        align-items: flex-start;
     }
-    .nav-links.open{
-        display: flex;
+    .nav-links.open1{
+       visibility: visible;
+       max-height: 340px;
     }
     .sourced .cards{
         grid-template-columns: 1fr;
@@ -341,4 +516,82 @@ ul a{
         bottom: 10px;
         left: 10px;
     }
+    .grid{
+        gap: 8px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .grid .box{
+        grid-row: auto;
+        grid-column: auto;
+    }
+     .grid .box1{
+        grid-column: span 2;
+    }
+     .grid .box6{
+        grid-column: span 2;
+    }
+    .testimonail{
+        height: max-content;
+    }
+    .visit{
+        grid-template-columns: 1fr;
+    }
+    .book{
+        grid-template-columns: 1fr;
+    }
+
+}
+@media screen and (min-width: 700px) and (max-width: 1200px){
+
+    .sourced .cards{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .flex{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .boxs{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .Emberline-coffee{
+        grid-template-columns: 1fr;
+    }
+    .one{
+        height: auto;
+    }
+    .bar{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .flex h4{
+        font-size: 2.4rem;
+    }
+    #home{
+        padding: 10px;
+        min-height: 500px;
+    }
+   
+    .grid{
+        gap: 8px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .grid .box{
+        grid-row: auto;
+        grid-column: auto;
+    }
+     .grid .box1{
+        grid-column: span 2;
+    }
+     .grid .box6{
+        grid-column: span 2;
+    }
+    .testimonail{
+        height: max-content;
+    }
+    .visit{
+        grid-template-columns: 1fr;
+    }
+    .book{
+        grid-template-columns: 1fr 1fr;
+    }
+
 }
