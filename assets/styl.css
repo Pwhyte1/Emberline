@@ -450,6 +450,7 @@ ul a{
         }
         footer p{
             color: rgb(250, 219, 181);
+            margin-top: 10px;
         }
         footer{
             padding: 10px;
@@ -539,6 +540,12 @@ ul a{
     .book{
         grid-template-columns: 1fr;
     }
+    .footer-container{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+        
 
 }
 @media screen and (min-width: 700px) and (max-width: 1200px){
